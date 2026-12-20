@@ -1,0 +1,50 @@
+[
+  {
+    "name": "pydantic",
+    "category": "python",
+    "registry": "pypi",
+    "source": "https://pypi.org/project/pydantic",
+    "usage": "Validate typed data",
+    "install": "python -m pip install pydantic"
+  },
+  {
+    "name": "httpx",
+    "category": "python",
+    "registry": "pypi",
+    "source": "https://pypi.org/project/httpx",
+    "usage": "Test synchronous or asynchronous clients",
+    "install": "python -m pip install httpx"
+  },
+  {
+    "name": "sqlalchemy",
+    "category": "python",
+    "registry": "pypi",
+    "source": "https://pypi.org/project/sqlalchemy",
+    "usage": "Model transactions",
+    "install": "python -m pip install sqlalchemy"
+  },
+  {
+    "name": "alembic",
+    "category": "python",
+    "registry": "pypi",
+    "source": "https://pypi.org/project/alembic",
+    "usage": "Version database migrations",
+    "install": "python -m pip install alembic"
+  },
+  {
+    "name": "pytest",
+    "category": "python",
+    "registry": "pypi",
+    "source": "https://pypi.org/project/pytest",
+    "usage": "Parameterize edge cases",
+    "install": "python -m pip install pytest"
+  },
+  {
+    "name": "ruff",
+    "category": "python",
+    "registry": "pypi",
+    "source": "https://pypi.org/project/ruff",
+    "usage": "Check code style",
+    "install": "python -m pip install ruff"
+  }
+]
